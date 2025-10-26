@@ -1,0 +1,34 @@
+{
+  "name": "discord-multi-purpose-bot",
+  "version": "2.0.0",
+  "description": "Discord bot dengan AI, media processing, ticket system, dan Vercel deployment",
+  "main": "discord-media-bot.js",
+  "scripts": {
+    "start": "node discord-media-bot.js",
+    "dev": "nodemon discord-media-bot.js",
+    "test": "node discord-media-bot.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "ai",
+    "media",
+    "tiktok",
+    "vercel"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.5",
+    "canvas": "^2.11.2",
+    "@neoconfetti/canvas": "^1.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
